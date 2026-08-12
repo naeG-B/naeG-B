@@ -4,7 +4,7 @@
   <a href="www.linkedin.com/in/gean-borges-33b973366" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="gean_imk@outlook.com" target="_blank">
+  <a href="https://github.com/naeG-B/cybersecurity-home-labm" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-107C41?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Contact" />
   </a>
 </p>
@@ -18,7 +18,7 @@ My goal is continuous growth—exploring operating systems, network architecture
 | *Motto: "Continuous growth is the key to security"*
 
 * 📍 Based in: **Goiás, Brazil**
-* 🛠️ Currently focused on: **Computer Networks, Linux, and Security+ Certifications**
+* 🛠️ Currently focused on: **Computer Networks, Linux, and CyberSecurity certifications**
 * 🔭 Looking for: **Opportunities in Tier 1 Technical Support, Help Desk, and Cybersecurity projects**
 
 ---
@@ -34,15 +34,25 @@ My goal is continuous growth—exploring operating systems, network architecture
 
 ---
 
-📊 **GitHub Stats**
+🎓 **Education & Certifications**
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU-USUARIO-GITHUB&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+* 🎓 **B.S. in Information Systems** — *In Progress*
+* 🌐 **Cisco Networking Academy:** Introduction to Networks
+* 🛡️ **Coursera**:Fundations of CyberSecurity
+* 🛡️ **Try Hack Me**:Pre-Security
+* 🛡️ **Cisco Academy**:Introduction to Cybersecurity
+* 🐧**Cisco Academy**:Linux Unhatched
+* 🗣️ **English:** Advanced Proficiency
+
+---
+
+📂 **Featured Projects & Labs**
+
+* 🌐 **[Network-Infrastructure-Lab](https://github.com/naeG-B?tab=repositories)** — Simulation and troubleshooting of corporate network topologies, focusing on IP addressing, VLAN segmentation, and perimeter security controls (Cisco Packet Tracer).
 
 ---
 
 <p align="center">
-  <img src="https://myoctocat.com/assets/images/static-octocat.png" width="220" alt="GitHub Octocat" /><br>
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.pngg" width="220" alt="GitHub Octocat" /><br>
   <i>Thanks for visiting my profile! Feel free to explore my repositories.</i>
 </p>
