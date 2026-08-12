@@ -1,10 +1,10 @@
 # Hi there, I'm Gean Carlos! 👋
 
 <p align="left">
-  <a href="www.linkedin.com/in/gean-borges-33b973366" target="_blank">
+  <a href="https://www.linkedin.com/in/gean-borges-33b973366" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/naeG-B/cybersecurity-home-labm" target="_blank">
+  <a href="https://github.com/naeG-B/cybersecurity-home-lab" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO-107C41?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Contact" />
   </a>
 </p>
@@ -53,6 +53,6 @@ My goal is continuous growth—exploring operating systems, network architecture
 ---
 
 <p align="center">
-  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.pngg" width="220" alt="GitHub Octocat" /><br>
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="220" alt="GitHub Octocat" /><br>
   <i>Thanks for visiting my profile! Feel free to explore my repositories.</i>
 </p>
