@@ -48,11 +48,11 @@ My goal is continuous growth—exploring operating systems, network architecture
 
 📂 **Featured Projects & Labs**
 
-* 🌐 **[Network-Infrastructure-Lab](https://github.com/naeG-B?tab=repositories)** — Simulation and troubleshooting of corporate network topologies, focusing on IP addressing, VLAN segmentation, and perimeter security controls (Cisco Packet Tracer).
+* 🛡️ **[CyberSecurity-Home-Lab](https://github.com/naeG-B/cybersecurity-home-lab)** — My first project, focused on sharing what I'm learning and helping beginners acquire technical knowledge.
 
 ---
 
 <p align="center">
-  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="220" alt="GitHub Octocat" /><br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="220" alt="GitHub Octocat" /><br>
   <i>Thanks for visiting my profile! Feel free to explore my repositories.</i>
 </p>
