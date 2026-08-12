@@ -37,12 +37,48 @@ My goal is continuous growth—exploring operating systems, network architecture
 🎓 **Education & Certifications**
 
 * 🎓 **B.S. in Information Systems** — *In Progress*
+
 * 🌐 **Cisco Networking Academy:** Introduction to Networks
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/networking-basics.png" alt="Cisco Introduction to Networks Certificate" width="600" />
+  </details>
+
 * 🛡️ **Coursera:** Foundations of Cybersecurity
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/cybersecurity-foundations.png" alt="Coursera Foundations of Cybersecurity Certificate" width="600" />
+  </details>
+
 * 🛡️ **TryHackMe:** Pre-Security
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/pre-security.png" alt="TryHackMe Pre-Security Certificate" width="600" />
+  </details>
+
 * 🛡️ **Cisco Academy:** Introduction to Cybersecurity
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/itroduction-cybersecurity.png" alt="Cisco Introduction to Cybersecurity Certificate" width="600" />
+  </details>
+
 * 🐧 **Cisco Academy:** Linux Unhatched
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/linux-unhatched.png" alt="Cisco Linux Unhatched Certificate" width="600" />
+  </details>
+
 * 🗣️ **English:** Advanced Proficiency
+  <details>
+    <summary>🔍 View Certificate</summary>
+    <br>
+    <img src="./certificates/b2-english.png" alt="English Certificate" width="600" />
+  </details>
 
 ---
 
