@@ -38,10 +38,10 @@ My goal is continuous growth—exploring operating systems, network architecture
 
 * 🎓 **B.S. in Information Systems** — *In Progress*
 * 🌐 **Cisco Networking Academy:** Introduction to Networks
-* 🛡️ **Coursera**:Fundations of CyberSecurity
-* 🛡️ **Try Hack Me**:Pre-Security
-* 🛡️ **Cisco Academy**:Introduction to Cybersecurity
-* 🐧**Cisco Academy**:Linux Unhatched
+* 🛡️ **Coursera:** Foundations of Cybersecurity
+* 🛡️ **TryHackMe:** Pre-Security
+* 🛡️ **Cisco Academy:** Introduction to Cybersecurity
+* 🐧 **Cisco Academy:** Linux Unhatched
 * 🗣️ **English:** Advanced Proficiency
 
 ---
