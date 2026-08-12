@@ -1,4 +1,4 @@
-# Hi there, I'm Gean Carlos! 👋
+# Hi there, I'm Gean Borges! 👋
 
 <p align="left">
   <a href="https://www.linkedin.com/in/gean-borges-33b973366" target="_blank">
