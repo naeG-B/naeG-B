@@ -84,7 +84,7 @@ My goal is continuous growth—exploring operating systems, network architecture
 
 📂 **Featured Projects & Labs**
 
-* 🛡️ **[CyberSecurity-Home-Lab](https://github.com/naeG-B/cybersecurity-home-lab)** — My first project, focused on sharing what I'm learning and helping beginners acquire technical knowledge.
+* 🐧 **[Linux-Fundamentals-Lab](https://github.com/naeG-B/linux-fundamentals-lab)** — Hands-on Linux repository created to document my learning journey and share practical command-line knowledge with beginners.
 
 ---
 
