@@ -84,7 +84,12 @@ My goal is continuous growth—exploring operating systems, network architecture
 
 📂 **Featured Projects & Labs**
 
-* 🐧 **[Linux-Fundamentals-Lab](https://github.com/naeG-B/linux-fundamentals-lab)** — Hands-on Linux repository created to document my learning journey and share practical command-line knowledge with beginners.
+📁 **Featured Projects & Labs**
+
+* 🏢 **[homelab-novatech](https://github.com/naeG-B/homelab-novatech)** – Enterprise hybrid laboratory simulating Active Directory Domain Services (AD DS), DNS/DHCP configuration, and automated identity management (IAM) via PowerShell scripts.
+* 🐧 **[Linux-Fundamentals-Lab](https://github.com/naeG-B/linux-fundamentals-lab)** – Hands-on Linux repository created to document my learning journey and share practical command-line knowledge with beginners.
+
+---
 
 ---
 
